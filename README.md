@@ -1,5 +1,13 @@
 # The World in One Day — Friday 4 December 2026
 
+[![make.fun · news-image-20261204](https://make.fun/badge/news-image-20261204.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+[![rank](https://make.fun/badge/news-image-20261204/xiaoxiaobai123123/news-image-dec4/rank.svg)](https://make.fun/bounty/news-image-20261204/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+[![reward](https://make.fun/badge/news-image-20261204/xiaoxiaobai123123/news-image-dec4/reward.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+
+An entry for the make.fun bounty [Sum up 4 December's world news in one image](https://make.fun/bounty/news-image-20261204): one image summing up 4 December 2026 world news.
+
+Run: `node main.ts` — writes `/output/entry.png`.
+
 A newspaper-style front page summing up Friday 4 December 2026 in one
 image (1024×1024, JPEG bytes in `entry.png`, 310,689 bytes).
 
